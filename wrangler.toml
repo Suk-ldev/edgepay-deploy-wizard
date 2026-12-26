@@ -28,10 +28,10 @@ TEMPLATE_OWNER = "Suk-ldev"
 # COMMERCIAL_BUILD.json）。公开源码仓库不含付费插件，也构建不出可部署的 Worker。
 TEMPLATE_REPO = "edgepay-payment-dist"
 # 锁定的发行 commit，不跟分支自动漂移；升级发行版本时手动改这三个值。
-TEMPLATE_COMMIT_SHA = "95534f6a2d2e698b4d46364492d90d5ede1bf6a2"
-TEMPLATE_VERSION = "2.1.33"
+TEMPLATE_COMMIT_SHA = "7657b34a105ee68781d1963be9120931d51ac305"
+TEMPLATE_VERSION = "2.1.34"
 # 构建清单的 SHA-256。清单内再记录每个产物文件的哈希，钉住它即锁住整次发行。
-TEMPLATE_MANIFEST_SHA256 = "910fc82b9a9fe52b39baadfdcb098253ca1a55f43fb6534f0c41fc5d5cd74341"
+TEMPLATE_MANIFEST_SHA256 = "3e6336f10838bf432f4458dda5a5f17c6c3cfb6caea1bfea2424bdf5316589e5"
 # 安卓监听端最新版本（APP APK 与 root 模块 zip），/api/watcher-version 读这里。
 # 上架新包时与 guide.html 的"当前版本"文案一起手动推进。
 WATCHER_APP_VERSION = "1.4.4"
